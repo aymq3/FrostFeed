@@ -29,7 +29,7 @@ FrostFeed is a lightweight, zero-dependency Chrome/Edge (Manifest V3) extension 
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/xarv0/FrostFeed.git
+   git clone https://github.com/aymq3/FrostFeed.git
    ```
 2. Open `chrome://extensions` (or `edge://extensions` / `brave://extensions`).
 3. Enable **Developer mode** (top-right toggle).

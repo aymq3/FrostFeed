@@ -3,7 +3,7 @@
   "name": "FrostFeed",
   "version": "1.0.0",
   "description": "Browse archived Reddit user profiles natively inside Reddit's UI, powered by Arctic Shift.",
-  "author": "xarv0",
+  "author": "aymq3",
   "minimum_chrome_version": "102",
   "permissions": [],
   "host_permissions": ["https://arctic-shift.photon-reddit.com/*"],
