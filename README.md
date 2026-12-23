@@ -1,5 +1,8 @@
 # FrostFeed
 
+> [!WARNING]
+> **Status (December 2026): Currently non-functional.** FrostFeed no longer functions correctly because its sole upstream data source, [Arctic Shift](https://arctic-shift.photon-reddit.com) (an independent open-source project, not affiliated with Reddit), is currently offline and returning HTTP 500 (`Technical difficulties`). See [ArthurHeitmann/arctic_shift#99](https://github.com/ArthurHeitmann/arctic_shift/issues/99) for updates.
+
 **Browse archived Reddit user profiles natively inside Reddit's UI.**
 
 FrostFeed is a lightweight, zero-dependency Chrome/Edge (Manifest V3) extension that adds an **Archive** tab directly to Reddit user profiles. Powered by the public [Arctic Shift](https://arctic-shift.photon-reddit.com) archive, it lets you read archived posts and comments in a native Reddit-style feed — without leaving the page or touching Reddit's API.
